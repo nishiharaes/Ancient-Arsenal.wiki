@@ -14,10 +14,10 @@
 
 ## 📖 What is Ancient Arsenal?
 
-**Ancient Arsenal** is a Minecraft mod focused on rewarding exploration of Ancient Cities and expanding gameplay with:
+**Ancient Arsenal** is a Minecraft mod focused on rewarding exploration of Minecraft structures expanding gameplay with:
 
-- ⚔️ Powerful, lore-rich tools and armor
-- 🏆 Hidden upgrade materials and rare loot
+- ⚔️ Powerful tools and armor
+- 🏆 Hidden upgrade materials and new enchantments
 - 📦 New crafting paths, custom ores, and secret gear
 
 ---
