@@ -125,7 +125,7 @@ These templates are used to upgrade your iron gear into a higher tier:
 
 ---
 
-### Tool sets
+### ⚔️ Tool sets
 
 | Material       | Durability | Mining Speed | Attack Damage (Sword) | Enchantability | Repair Ingredient          |
 | -------------- | ---------- | ------------ | --------------------- | -------------- | -------------------------- |
@@ -151,6 +151,7 @@ These templates are used to upgrade your iron gear into a higher tier:
 | Sandspire Upgrade     | Iron Gear        | Sandspire Ingot        | Sandspire Gear   |
 | Chorus Alloy Upgrade  | Iron Gear        | Chorus Alloy Ingot     | Chorus Alloy Gear|
 
+---
 
 
 > ➕ _Want to see crafting recipes or upgrade paths?_  
