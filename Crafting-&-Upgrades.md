@@ -10,6 +10,7 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
   - [Hexwood](#-hexwood)
   - [Blazebound](#-blazebound)
   - [Sandspire](#-sandspire)
+  - [Chorus Alloy](#-chorus-alloy)
 
 
 - [Smithing Upgrades](#smithing-upgrades)
@@ -19,6 +20,7 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
   - [Hexwood](#-hexwood-1)
   - [Blazebound](#-blazebound-1)
   - [Sandspire](#-sandspire-1)
+  - [Chorus Alloy](#-chorus-alloy-1)
 
 
 ---
@@ -85,6 +87,16 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
 
 ![](https://nishi.s-ul.eu/XgXxc9jh)
 
+### 🎵 Chorus Alloy
+
+-- **Chorus Alloy Ingot**
+
+![](https://nishi.s-ul.eu/bc3rKCQO)
+
+-- **Chorus Alloy Upgrade Template**
+
+![](https://nishi.s-ul.eu/8wc7VQOm)
+
 ## 🛡️ Smithing Upgrades
 
 > A sword has been used as an example base item for each smithing recipe. Using any tool or armor from the same material group will result in the corresponding upgrade.
@@ -112,6 +124,10 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
 ## ⏳ Sandspire
 
 ![](https://nishi.s-ul.eu/qKZCNaFW)
+
+## 🎵 Chorus Alloy
+
+![](https://nishi.s-ul.eu/Zkn3xdwX)
 
 
 
