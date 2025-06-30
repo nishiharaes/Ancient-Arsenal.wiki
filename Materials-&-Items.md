@@ -134,7 +134,7 @@ These templates are used to upgrade your iron gear into a higher tier:
 | Pigsteel       | 1750       | 8.0          | 7.0                   | 12             | Pigsteel Ingot             |
 | Hexwood        | 1700       | 7.0          | 7.0                   | 16             | Hexwood Ingot              |
 | Blazebound     | 400        | 6.5          | 6.5                   | 15             | Blazebound Ingot           |
-| Sandspire      | 325        | 6.5          | 6.5                   | 15             | Chorus Alloy Ingot         |
+| Sandspire      | 325        | 6.5          | 6.5                   | 15             | Sandspire Ingot         |
 | Chorus Alloy   | 600        | 7.0          | 7.0                   | 14             | Chorus Alloy Ingot         |
 
 ---
