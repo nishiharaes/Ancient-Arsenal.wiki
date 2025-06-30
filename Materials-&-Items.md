@@ -109,6 +109,50 @@ These templates are used to upgrade your iron gear into a higher tier:
 
 ---
 
+## 🛡️ Armor Stats & Effects
+
+### 🛡️ Armor Sets
+
+| Material       | Total Armor | Toughness | Knockback Res | Enchantability | Full Set Effects                        |
+|----------------|-------------|-----------|----------------|----------------|-----------------------------------------|
+| Tenebrine      | 26          | 3.0       | 0.2            | 20             | Resistance II, Absorption I             |
+| Nautilite      | 23          | 2.5       | 0.1            | 16             | Water Breathing, Dolphin’s Grace        |
+| Pigsteel       | 20          | 2.5       | 0.1            | 18             | Piglin Neutrality, Strength                       |
+| Hexwood        | 20          | 2.0       | 0.1            | 18             | Absorbtion                           |
+| Blazebound     | 17          | 1.5       | 0.0            | 15             | Fire Resistance                         |
+| Sandspire      | 17          | 1.5       | 0.0            | 15             | Resistance                                |
+| Chorus Alloy   | 17          | 1.0       | 0.0            | 14             | Slow falling         |
+
+---
+
+### Tool sets
+
+| Material       | Durability | Mining Speed | Attack Damage (Sword) | Enchantability | Repair Ingredient          |
+| -------------- | ---------- | ------------ | --------------------- | -------------- | -------------------------- |
+| Tenebrine      | 2300       | 10.0         | 9.0                   | 15             | Tenebrine Ingot            |
+| Nautilite      | 1900       | 8.5          | 7.5                   | 14             | Nautilite Ingot            |
+| Pigsteel       | 1750       | 8.0          | 7.0                   | 12             | Pigsteel Ingot             |
+| Hexwood        | 1700       | 7.0          | 7.0                   | 16             | Hexwood Ingot              |
+| Blazebound     | 400        | 6.5          | 6.5                   | 15             | Blazebound Ingot           |
+| Sandspire      | 325        | 6.5          | 6.5                   | 15             | Chorus Alloy Ingot         |
+| Chorus Alloy   | 600        | 7.0          | 7.0                   | 14             | Chorus Alloy Ingot         |
+
+---
+
+### ⚒️ Upgrade Paths
+
+| Template Name         | Base Material   | Upgrade Material      | Output Gear     |
+|-----------------------|------------------|------------------------|------------------|
+| Tenebrine Upgrade     | Netherite Gear   | Tenebrine Ingot        | Tenebrine Gear   |
+| Nautilite Upgrade     | Diamond Gear     | Nautilite Ingot        | Nautilite Gear   |
+| Pigsteel Upgrade      | Diamond Gear     | Pigsteel Ingot         | Pigsteel Gear    |
+| Hexwood Upgrade       | Diamond Gear     | Hexwood Ingot          | Hexwood Gear     |
+| Blazebound Upgrade    | Iron Gear        | Blazebound Ingot       | Blazebound Gear  |
+| Sandspire Upgrade     | Iron Gear        | Sandspire Ingot        | Sandspire Gear   |
+| Chorus Alloy Upgrade  | Iron Gear        | Chorus Alloy Ingot     | Chorus Alloy Gear|
+
+
+
 > ➕ _Want to see crafting recipes or upgrade paths?_  
 > Check out the [Crafting & Upgrade Recipes](./Crafting-&-Upgrades) page.  
 > 🔍 _Missing an item?_ Let me know or file an issue on GitHub!
