@@ -26,7 +26,7 @@
 
 - [Crafting & Upgrade Recipes](./Crafting-&-Upgrades)
 - [Loot Tables & Spawn Locations](./Loot-&-Exploration)
-- [Materials & Items](./Items-&-Blocks)
+- [Materials & Items](./Materials-&-Items)
 - [Installation & Dependencies](./Installation)
 
 ---
