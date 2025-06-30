@@ -109,7 +109,7 @@ These templates are used to upgrade your iron gear into a higher tier:
 
 ---
 
-## 🛡️ Armor Stats & Effects
+## 🛡️ Material Stats & Effects
 
 ### 🛡️ Armor Sets
 
