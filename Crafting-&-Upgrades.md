@@ -9,6 +9,8 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
   - [Pigsteel](#-pigsteel)
   - [Hexwood](#-hexwood)
   - [Blazebound](#-blazebound)
+  - [Sandspire](#-sandspire)
+
 
 - [Smithing Upgrades](#smithing-upgrades)
   - [Tenebrine](#-tenebrine-1)
@@ -16,6 +18,8 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
   - [Pigsteel](#-pigsteel-1)
   - [Hexwood](#-hexwood-1)
   - [Blazebound](#-blazebound-1)
+  - [Sandspire](#-sandspire-1)
+
 
 ---
 
@@ -71,6 +75,16 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
 
 ![](https://nishi.s-ul.eu/dJJhz8Gd)
 
+### ⏳ Sandspire
+
+-- **Sandspire Ingot**
+
+![](https://nishi.s-ul.eu/JLtqfD9W)
+
+-- **Sandspire Upgrade Template**
+
+![](https://nishi.s-ul.eu/XgXxc9jh)
+
 ## 🛡️ Smithing Upgrades
 
 > A sword has been used as an example base item for each smithing recipe. Using any tool or armor from the same material group will result in the corresponding upgrade.
@@ -94,6 +108,10 @@ This page outlines all crafting and smithing recipes available in the **Ancient 
 ### 🔥 Blazebound
 
 ![](https://nishi.s-ul.eu/McuMp3U4)
+
+## ⏳ Sandspire
+
+![](https://nishi.s-ul.eu/qKZCNaFW)
 
 
 
