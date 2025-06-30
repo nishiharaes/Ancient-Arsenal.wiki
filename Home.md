@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://your-banner-link.com/banner.png" alt="Ancient Arsenal Banner" width="600"/>
+  <img src="https://nishi.s-ul.eu/KUT7Wvjt" alt="Ancient Arsenal Banner" width="600"/>
 
   # 🗡️ Ancient Arsenal
 
